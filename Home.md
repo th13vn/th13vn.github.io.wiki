@@ -1,1 +1,1 @@
-Welcome to the th13vn.github.io wiki!
+Welcome to the th13vn.github.io notes!
